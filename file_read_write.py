@@ -1,0 +1,8 @@
+# Write
+with open("notes.txt", "w") as f:
+    f.write("Learning Python is fun!!")
+
+# Read
+with open("notes.txt", "r") as f:
+    content = f.read()
+    print(content)
